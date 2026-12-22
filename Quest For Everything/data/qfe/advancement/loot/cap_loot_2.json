@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:loot/plenty_pottery_sherd",
+  "parent": "qfe:loot/snort_pottery_sherd",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

@@ -1,0 +1,1 @@
+function qfe:universal/handle_item_obtained {'section':'loot', 'name':'chiseled_soulshale', 'item':'minecraft:chiseled_soulshale'}

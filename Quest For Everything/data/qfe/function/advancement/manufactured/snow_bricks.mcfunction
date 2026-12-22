@@ -1,0 +1,1 @@
+function qfe:universal/handle_item_obtained {'section':'manufactured', 'name':'snow_bricks', 'item':'minecraft:snow_bricks'}

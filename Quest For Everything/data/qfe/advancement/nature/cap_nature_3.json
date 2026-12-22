@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:nature/pale_hanging_moss",
+  "parent": "qfe:nature/brittle_ice",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

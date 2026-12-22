@@ -1,0 +1,1 @@
+function qfe:universal/handle_item_obtained {'section':'nature', 'name':'brittle_ice', 'item':'minecraft:brittle_ice'}

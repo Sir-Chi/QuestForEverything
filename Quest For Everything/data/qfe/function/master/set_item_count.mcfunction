@@ -1,18 +1,18 @@
-scoreboard players set .TotalToGet score 1734
+scoreboard players set .TotalToGet score 1769
 
 scoreboard players set .TotalToGet agriculture_score 65
-scoreboard players set .TotalToGet brewing_score 181
+scoreboard players set .TotalToGet brewing_score 189
 scoreboard players set .TotalToGet end_score 35
-scoreboard players set .TotalToGet loot_score 121
-scoreboard players set .TotalToGet manufactured_score 117
-scoreboard players set .TotalToGet nature_score 81
+scoreboard players set .TotalToGet loot_score 123
+scoreboard players set .TotalToGet manufactured_score 126
+scoreboard players set .TotalToGet nature_score 85
 scoreboard players set .TotalToGet nether_score 97
 scoreboard players set .TotalToGet ocean_score 62
 scoreboard players set .TotalToGet redstone_and_transport_score 58
 scoreboard players set .TotalToGet copper_score 127
 scoreboard players set .TotalToGet resources_score 47
 scoreboard players set .TotalToGet sand_and_glass_score 57
-scoreboard players set .TotalToGet stone_score 111
+scoreboard players set .TotalToGet stone_score 123
 scoreboard players set .TotalToGet terracotta_and_concrete_score 97
 scoreboard players set .TotalToGet tools_and_combat_score 144
 scoreboard players set .TotalToGet wood_score 222

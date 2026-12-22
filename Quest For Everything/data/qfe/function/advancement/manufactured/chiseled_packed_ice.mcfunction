@@ -1,0 +1,1 @@
+function qfe:universal/handle_item_obtained {'section':'manufactured', 'name':'chiseled_packed_ice', 'item':'minecraft:chiseled_packed_ice'}

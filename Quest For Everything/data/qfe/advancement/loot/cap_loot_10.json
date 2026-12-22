@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:loot/music_disc_bounce",
+  "parent": "qfe:loot/music_disc_flurry",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

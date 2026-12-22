@@ -10,7 +10,7 @@
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "qfe:loot/angler_pottery_sherd",
+  "parent": "qfe:loot/heartbreak_pottery_sherd",
   "criteria": {
     "has_obtained_item": {
       "trigger": "minecraft:inventory_changed",

@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:loot/sculk_sensor",
+  "parent": "qfe:loot/chiseled_soulshale",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

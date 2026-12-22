@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:stone/pointed_dripstone",
+  "parent": "qfe:stone/dripstone_block",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

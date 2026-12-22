@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:stone/sulfur_brick_wall",
+  "parent": "qfe:stone/polished_calcite_brick_wall",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

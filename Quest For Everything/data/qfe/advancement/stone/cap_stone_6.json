@@ -1,5 +1,5 @@
 {
-  "parent": "qfe:stone/polished_deepslate_wall",
+  "parent": "qfe:stone/chiseled_tuff_bricks",
   "criteria": {
     "tick": {
       "trigger": "minecraft:tick"

@@ -1,0 +1,1 @@
+function qfe:universal/handle_item_obtained {'section':'stone', 'name':'calcite_slab', 'item':'minecraft:calcite_slab'}
